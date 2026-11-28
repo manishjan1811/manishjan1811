@@ -51,7 +51,7 @@ A **one-command installer** for 30+ web-pentesting tools on Linux/macOS — heal
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=manishjan1811&show_icons=true&hide_border=true&disable_animations=true&include_all_commits=true&count_private=true&rank_icon=percentile&hide=issues,contribs&title_color=3fb950&icon_color=2f81f7&text_color=c9d1d9&bg_color=0d1117" alt="Manish's GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=manishjan1811&show_icons=true&hide_border=true&disable_animations=true&include_all_commits=true&count_private=true&hide_rank=true&hide=issues,contribs&title_color=3fb950&icon_color=2f81f7&text_color=c9d1d9&bg_color=0d1117" alt="Manish's GitHub stats" />
   <img height="170" src="https://streak-stats.demolab.com/?user=manishjan1811&hide_border=true&background=0d1117&stroke=1b2230&ring=3fb950&fire=2f81f7&currStreakNum=c9d1d9&currStreakLabel=3fb950&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak" />
 </p>
 
