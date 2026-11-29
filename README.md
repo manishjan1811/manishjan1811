@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Manish Jangra: VAPT analyst and full-stack developer. Open-source tools: Bugbro, Vaptools and VAPT_Notes" src="assets/banner-light.svg" width="100%">
+  <img alt="Manish Jangra: VAPT analyst and full-stack developer. Open-source tools: Bugbro, Vaptools, GoLive Check and VAPT_Notes" src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -31,10 +31,11 @@ I test websites and APIs for security bugs, and I build web apps.
 |:-:|---|---|---|
 | 🐞 | **[Bugbro](https://github.com/manishjan1811/Bugbro)** | Checks a website for common security problems. A simple web page shows every command it runs, and it never touches anything outside your scope | Python |
 | 🧰 | **[Vaptools](https://github.com/manishjan1811/Vaptools)** | Installs 49 web-pentest tools with one command, on Linux and macOS, and checks that each one works | Python |
+| 🚦 | **[GoLive Check](https://github.com/manishjan1811/golive-check)** | Checks a website before it goes live: security headers, leaked files, keys in JavaScript, SEO and privacy (India DPDP). One command, with a report you can give your client | Node.js |
 | 📚 | **[VAPT_Notes](https://github.com/manishjan1811/vapt-notes)** | A free website that teaches web security in simple English: 24 bug types, each with test steps, Burp examples and fixes. **[Open it →](https://manishjan1811.github.io/vapt-notes/)** | HTML, JS |
 
 > [!TIP]
-> They work together: **Vaptools** installs the tools, **Bugbro** runs them on a website, and **VAPT_Notes** explains what each finding means.
+> They work together: **Vaptools** installs the tools, **Bugbro** runs them on a website, **GoLive Check** checks your own site before launch, and **VAPT_Notes** explains what each finding means.
 
 <br>
 
@@ -64,6 +65,7 @@ I test websites and APIs for security bugs, and I build web apps.
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
   <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white">
   <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB">
