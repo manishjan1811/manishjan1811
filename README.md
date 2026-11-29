@@ -1,52 +1,84 @@
-<h1 align="center">Hi, I'm Manish 👋</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Manish Jangra: VAPT analyst and full-stack developer. Open-source tools: Bugbro, Vaptools and VAPT_Notes" src="assets/banner-light.svg" width="100%">
+</picture>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=3FB950&center=true&vCenter=true&width=620&lines=Security+Analyst;Full-Stack+Developer;Bug+Bounty+Hunter;I+automate+recon+%26+ship+web+apps" alt="roles" />
+  <a href="https://manishjangra.life"><img alt="Portfolio: manishjangra.life" src="https://img.shields.io/badge/Portfolio-manishjangra.life-3fb950?style=for-the-badge&logo=firefox&logoColor=white"></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=manishjan1811&label=Profile%20views&color=3fb950&style=for-the-badge">
 </p>
+
+<br>
+
+## 👋 Hi, I'm Manish
+
+I test websites and APIs for security bugs, and I build web apps.
+
+- 🛡️ **VAPT analyst** (CEH, CRTA): web, API and network penetration testing
+- 💻 **Full-stack developer**: React, TypeScript and Tailwind on the front, Python for tools and automation
+- 🔭 I build **free, open-source security tools** for the bug bounty community
+- 📫 Want to work together? Reach me through **[manishjangra.life](https://manishjangra.life)**
+
+<br>
+
+---
+
+<br>
+
+## 🧰 My open-source tools
+
+| | Project | What it does | Built with |
+|:-:|---|---|---|
+| 🐞 | **[Bugbro](https://github.com/manishjan1811/Bugbro)** | Checks a website for common security problems. A simple web page shows every command it runs, and it never touches anything outside your scope | Python |
+| 🧰 | **[Vaptools](https://github.com/manishjan1811/Vaptools)** | Installs 49 web-pentest tools with one command, on Linux and macOS, and checks that each one works | Python |
+| 📚 | **[VAPT_Notes](https://github.com/manishjan1811/vapt-notes)** | A free website that teaches web security in simple English: 24 bug types, each with test steps, Burp examples and fixes. **[Open it →](https://manishjan1811.github.io/vapt-notes/)** | HTML, JS |
+
+> [!TIP]
+> They work together: **Vaptools** installs the tools, **Bugbro** runs them on a website, and **VAPT_Notes** explains what each finding means.
+
+<br>
+
+---
+
+<br>
+
+## 🤝 How I can help you
+
+| | Service | In simple words |
+|:-:|---|---|
+| 🌐 | **Web app penetration testing** | I look for security bugs in your website before attackers do, and show how to fix them |
+| 🔌 | **API penetration testing** | I test your API for broken access control, leaks and other common mistakes |
+| 🖥️ | **Network penetration testing** | I check your servers and services for weak spots |
+| 💻 | **Full-stack projects** | I build fast, clean web apps with React, TypeScript and Tailwind |
+
+<p align="center"><b>📫 <a href="https://manishjangra.life">Contact me through my portfolio</a></b></p>
+
+<br>
+
+---
+
+<br>
+
+## 🛠️ Tech and tools
 
 <p align="center">
-  <b>Security enthusiast & web developer</b> — I build tools for bug-bounty recon and ship clean web apps.
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
+  <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black">
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white">
 </p>
 
-<p align="center">
-  <a href="https://manishjangra.life"><img src="https://img.shields.io/badge/Portfolio-manishjangra.life-3fb950?style=for-the-badge&logo=firefox&logoColor=white"></a>
-  <img src="https://komarev.com/ghpvc/?username=manishjan1811&label=Profile%20views&color=3fb950&style=for-the-badge" alt="profile views" />
-</p>
+<p align="center"><b>Security:</b> Burp Suite, reconnaissance, subdomain enumeration, HTTP probing, nuclei, fuzzing and recon automation</p>
+
+<br>
 
 ---
 
-- 🛡️ Into **web application security**, reconnaissance, and automation
-- 🔭 Building **open-source security tooling** for the bug-bounty community
-- 🌐 Also build front-end web apps with **React / TypeScript / Tailwind**
-- 💬 Ask me about **recon automation, web pentesting, or web development**
-- 📫 Reach me through my portfolio → **[manishjangra.life](https://manishjangra.life)**
-
----
-
-## 🚀 Featured projects
-
-### 🐞 [Bugbro](https://github.com/manishjan1811/Bugbro)
-A **scope-safe, crash-resistant web recon scanner** for bug bounty & learning — command line **and** a one-click local Web UI. It finds subdomains, checks what's alive, collects URLs & parameters, and runs safe checks for common web issues — never touching a host outside your target. *(Python)*
-
-### 🧰 [Vaptools](https://github.com/manishjan1811/Vaptools)
-A **one-command installer** for 30+ web-pentesting tools on Linux/macOS — health-checked installs, lite/recon/full profiles, repair & uninstall. The companion setup tool for Bugbro. *(Python)*
-
----
-
-## 🛠️ Tech & tools
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
-**Security:** reconnaissance, subdomain enumeration, HTTP probing, nuclei, fuzzing, and recon automation.
-
----
+<br>
 
 ## 📊 GitHub stats
 
@@ -59,8 +91,10 @@ A **one-command installer** for 30+ web-pentesting tools on Linux/macOS — heal
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manishjan1811&layout=compact&hide_border=true&disable_animations=true&langs_count=8&title_color=3fb950&text_color=c9d1d9&bg_color=0d1117" alt="Top languages" />
 </p>
 
+<br>
+
 ---
 
 <p align="center">
-  <sub>⚖️ My security tools are for <b>authorised testing, bug bounty, CTFs, and learning</b> only.</sub>
+  <sub>⚖️ My security tools are for <b>authorised testing, bug bounty, CTFs and learning</b> only.</sub>
 </p>
